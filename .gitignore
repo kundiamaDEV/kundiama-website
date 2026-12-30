@@ -1,0 +1,39 @@
+#CREDENCIAIS E AMBIENTE
+.env
+.env.*
+!.env.example
+
+#DEPENDENCIAS
+/vendor/
+
+#LOGS
+/storage/logs/*
+!/storage/cache/.gitkeep
+
+#CACHE
+/storage/cache/*
+!/storage/cache/.gitkeep
+
+#UPLOADS
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+
+#FICHEIROS TEMPORÁRIOS
+*.tmp
+*.log 
+*.bak
+*.old
+*.swp
+*.swo
+
+#sistema operativo
+tHUMBS.DB
+.ds_Store
+desktop.ini
+
+#EDITORES
+.vscode/
+.idea/
+
+#FICHEIROS DE TESTES LOCAIS
+teste_pdo.php
