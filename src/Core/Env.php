@@ -42,8 +42,8 @@
                 $key = trim($key);
                 $value = trim($value);
 
-                if(!preg_match('/^[A-Z][A-Z0-9_]* $KEY')){
-                    throw new RuntimeException('nOME DA VARIÁVEL INVÁLIDO NO .ENV, linha'.($lineNumber+1));
+                if(!preg_match('/^[A-Z][A-Z0-9_]*$/', $key)){
+                    throw new RuntimeException('NOME DA VARIÁVEL INVÁLIDO NO .ENV, linha'.($lineNumber+1));
                 }
 
                 if(strlen($value)>=2 && ($value[0]==='"' && str_ends_with($value,'"'))|| ($value[0]==="'" && str_ends_with($value,"'"))){
@@ -66,7 +66,7 @@
             string $key,
             ?string $default=null): 
             ?string{
-                return $_ENV[$KEY] ?? $default;
+                return $_ENV[$key] ?? $default;
             }
 
             /**

@@ -26,6 +26,12 @@
 *.swp
 *.swo
 
+#ficheiros temporáriosde teste
+teste_conexao.php
+teste_conexao_*.php
+teste_pdo.php
+
+
 #sistema operativo
 tHUMBS.DB
 .ds_Store
