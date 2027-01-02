@@ -1,0 +1,25 @@
+{
+    "name": "kundiama/website",
+    "description": "website institucional e CMS",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "ext-mbstring": "*"
+    },
+
+    "autoload": {
+        "psr-4":{
+            "kundiama\\": "src/"
+        }
+    },
+
+    "config":{
+        "sort-packages":true,
+        "optimize-autoloader": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
